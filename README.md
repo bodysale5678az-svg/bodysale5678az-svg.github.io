@@ -24,4 +24,7 @@ Then open http://localhost:8081
 
 - GitHub — https://github.com/bodysale5678az-svg
 - LinkedIn — https://www.linkedin.com/in/mahmoud-saleh-b1a085362
+- Nafezly — https://nafezly.com/u/MahmoudSalehDev
+- Mostaql — https://mostaql.com/u/MahmoudSalehDev
+- Khamsat — https://khamsat.com/user/bodysaleaztwyyn
 - Email — bodysale5678az@gmail.com
