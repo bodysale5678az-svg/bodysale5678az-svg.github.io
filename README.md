@@ -27,4 +27,6 @@ Then open http://localhost:8081
 - Nafezly — https://nafezly.com/u/MahmoudSalehDev
 - Mostaql — https://mostaql.com/u/MahmoudSalehDev
 - Khamsat — https://khamsat.com/user/bodysaleaztwyyn
+- Kafiil — https://kafiil.com/u/mahmoud_saleh_dev
+- Nqrat — https://nqrat.com/profile/mahmoud_saleh
 - Email — bodysale5678az@gmail.com
